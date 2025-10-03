@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data files (falls sehr groß)
+*.csv
+*.xlsx
